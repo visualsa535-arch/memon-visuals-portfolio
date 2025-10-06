@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memon Visuals - AI Art Portfolio</title>
+    
+    <style>
+        :root {
+            --primary-color: #2ECC71; /* Attractive Green/Cyan */
+            --secondary-color: #3498DB; /* Attractive Blue */
+            --background-dark: #1C1C1C;
+            --text-light: #F0F0F0;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-dark);
+            color: var(--text-light);
+            text-align: center;
+        }
+
+        /* --- 3D BLOCK LETTER STYLING --- */
+        .header-content {
+            background-color: #222;
+            padding: 60px 20px 40px;
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            font-size: 5em;
+            font-weight: bold;
+            color: var(--primary-color);
+            /* 3D effect using text-shadow */
+            text-shadow: 
+                1px 1px 0 #1B8C50, 
+                2px 2px 0 #1B8C50, 
+                3px 3px 0 #1B8C50, 
+                4px 4px 0 #1B8C50, 
+                5px 5px 10px rgba(0, 0, 0, 0.5); 
+            letter-spacing: 5px;
+            line-height: 1.2;
+        }
+
+        .name {
+            font-size: 1.5em;
+            color: var(--secondary-color);
+            margin-top: 10px;
+        }
+
+        /* --- FOLDER CONTAINER STYLING --- */
+        #folders {
+            padding: 20px;
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            color: var(--secondary-color);
+        }
+
+        .folder-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 30px;
+        }
+
+        .folder-link {
+            display: block;
+            width: 200px;
+            text-decoration: none;
+            color: var(--text-light);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .folder-link:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px var(--primary-color);
+        }
+
+        /* NEW STYLE: Placeholder for no image */
+        .folder-icon {
+            width: 100%;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+            border: 5px solid #333;
+            border-radius: 8px;
+            background-color: #333; /* Dark box instead of image */
+        }
+        
+        .folder-link p {
+            margin-top: 10px;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+
+        /* --- UPLOAD SECTION STYLING --- */
+        #upload-section {
+            padding: 40px;
+            background-color: #252525;
+        }
+
+        #image-upload {
+            display: none; /* Hide the default input button */
+        }
+
+        .upload-button {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: background-color 0.3s ease;
+        }
+
+        .upload-button:hover {
+            background-color: #2980B9;
+        }
+
+        footer {
+            background-color: #222;
+            color: #888;
+            padding: 20px;
+            margin-top: 50px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-content">
+        <div class="logo">Memon Visuals</div>
+        <div class="name">Aamir Noor</div>
+    </header>
+
+    <main>
+        <section id="folders">
+            <h2>Explore Categories</h2>
+            <div class="folder-container">
+                
+                <a href="stylish.html" class="folder-link">
+                    <div class="folder-icon" style="background-color: #8E44AD;">✨</div>
+                    <p>Stylish</p>
+                </a>
+                
+                <a href="traditional.html" class="folder-link">
+                    <div class="folder-icon" style="background-color: #D35400;">🏺</div>
+                    <p>Traditional</p>
+                </a>
+
+                <a href="beach.html" class="folder-link">
+                    <div class="folder-icon" style="background-color: #2980B9;">🏖️</div>
+                    <p>Beach</p>
+                </a>
+
+                <a href="videos.html" class="folder-link">
+                    <div class="folder-icon" style="background-color: #C0392B;">🎥</div>
+                    <p>Videos</p>
+                </a>
+
+            </div>
+        </section>
+
+        <section id="upload-section">
+            <h2>Direct Upload (Feature Placeholder)</h2>
+            <p>This button shows where the upload functionality would go. It requires advanced server code to work fully.</p>
+            <input type="file" id="image-upload" accept="image/*" disabled>
+            <label for="image-upload" class="upload-button">Upload Picture to Folder</label>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Aamir Noor. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
